@@ -34,7 +34,6 @@ export const positions: AcademicPosition[] = [
   {
     role: "Research Assistant",
     institution: "Sabancı University",
-    departmentLabel: "Laboratory",
     department: "Systems Modelling and Decision Analytics Lab",
     location: "Istanbul, Türkiye",
     period: "September 2019 – September 2020",

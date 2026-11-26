@@ -24,6 +24,17 @@ export function DatasetsSection() {
               Zenodo
               <ExternalLinkIcon aria-hidden="true" className="size-3" />
             </a>
+            {dataset.articleUrl ? (
+              <a
+                className="inline-flex items-center gap-0.5 text-[0.6875rem] font-medium uppercase tracking-wide text-accent underline-offset-2 hover:underline"
+                href={dataset.articleUrl}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                Data Article
+                <ExternalLinkIcon aria-hidden="true" className="size-3" />
+              </a>
+            ) : null}
           </article>
         ))}
       </div>
