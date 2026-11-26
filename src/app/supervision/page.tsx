@@ -6,7 +6,7 @@ import type { Supervised, SupervisionLevel } from "@/types/supervision";
 
 export function generateMetadata(): Metadata {
   return {
-    title: "Student Supervision",
+    title: "Academic Advising and Mentorship",
     description:
       "Doctoral, master's, bachelor's, and internship students supervised by Ali Torkayesh at RWTH Aachen University.",
     alternates: {
@@ -53,7 +53,7 @@ export default function SupervisionPage() {
   return (
     <PageWrapper className="px-0 sm:px-0 lg:px-0">
       <SectionHeading>
-        Student Supervision
+        Academic Advising and Mentorship
       </SectionHeading>
       <div className="mt-10 space-y-10">
         {levelGroups.map((group) => {

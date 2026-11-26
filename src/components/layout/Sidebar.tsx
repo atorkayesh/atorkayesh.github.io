@@ -44,7 +44,7 @@ const navGroups = [
     links: [
       { href: "/#teaching", id: "teaching", label: "Teaching" },
       { href: "/#conferences", id: "conferences", label: "Conferences" },
-      { href: "/#supervision", id: "supervision", label: "Student Supervision" },
+      { href: "/#supervision", id: "supervision", label: "Academic Advising and Mentorship" },
       { href: "/#services", id: "services", label: "Services" },
     ],
   },
